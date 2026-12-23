@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://roblox-code-guardian.lovable.app/api/public/raw/a2327759f19929b8f0961f871e71f14977a5536a8c25fa35b32f472c195ea811"))()
+loadstring(game:HttpGet("https://roblox-code-guardian.lovable.app/api/public/raw/24c4932b2eaa7481bc02748525a55e6f0686cb0b17008400dda64d6a3f3a1fdf"))()
